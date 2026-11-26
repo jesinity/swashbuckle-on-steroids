@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Jesinity.SwashBuckleOnSteroids/Jesinity.SwashBuckleOnSteroids.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Jesinity.SwashBuckleOnSteroids.Tests/Jesinity.SwashBuckleOnSteroids.Tests.csproj" />
+  </Folder>
+</Solution>
