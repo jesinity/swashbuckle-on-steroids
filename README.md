@@ -42,9 +42,9 @@ There is deliberately no public endpoint to trigger an exception; tests inject o
 6. **ResponseContractFilter** aligns success/error content types and documents Location.
 7. **wwwroot/docs-assets** serves the flow PNG and a small custom Swagger stylesheet.
 
-This follows the DataExchangeService pattern: Markdown descriptions, annotated typed
-examples, and the `RemoveExtensionsFromProblemDetailsFilter` idea. Here the extra fields
-are also declared in the schema, so closing the schema does not exclude the real traceId.
+Markdown descriptions and annotated typed examples enrich the generated contract.
+The supported problem fields are explicitly declared in the schema, so closing it
+does not exclude the traceId returned at runtime.
 See [the implementation guide](docs/documentation-guide.md) for extension points and images.
 
 ## Error contract
@@ -87,7 +87,6 @@ host the image or rewrite the URL. See [image details](docs/documentation-guide.
 
 An intentionally small, single-process demo: no persistence, authentication, deployment or
 external integrations. Swagger is exposed in every environment. The queue resets on restart.
-This application is independent of the Predictive Maintenance service and its delivery pipeline.
 
 ## References
 
